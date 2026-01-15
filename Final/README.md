@@ -9,6 +9,24 @@
 - Goal: use as few moves as possible.
 - Uses small dedicated sorts for 2–5 numbers, and a greedy “cheapest move” strategy for bigger inputs.
 
+### How to Clone This Repository
+
+To clone this repository, use one of the following methods:
+
+**HTTPS (recommended for most users):**
+```bash
+git clone https://github.com/PracAcc3/Push_Swap2.git
+cd Push_Swap2/Final
+```
+
+**SSH (if you have SSH keys configured):**
+```bash
+git clone git@github.com:PracAcc3/Push_Swap2.git
+cd Push_Swap2/Final
+```
+
+After cloning, you'll be in the repository root. Navigate to the `Final` directory to access the push_swap project files.
+
 ### Instructions
 
 ### Compile
